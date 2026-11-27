@@ -1,11 +1,11 @@
 ---
-name: Snap Shot - Morgan Territory Brewing
-style: American Lager
+name: STOKED! - Henhouse Brewing
+style: Hazy Pale Ale
 size: 16 oz
-abv: 4.6
-price: 7
+abv: 5.4
+price: 8
 available: true
 order: 8
 ---
 
-A tasty snack indeed... Nom nom!
+One sip and you'll be STOKED! Nom nom!
