@@ -1,5 +1,5 @@
 ---
-name: Floating Islands - Fieldwork Brewing co.
+name: Moon Time - Morgan Territory Brewing
 style: Hazy IPA
 size: 16 oz
 abv: 6.8
