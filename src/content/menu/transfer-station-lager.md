@@ -1,11 +1,11 @@
 ---
-name: Cali Squeeze - Firestone Walker Brewing
-style: Fruited Wheat Beer
+name: Gummy Worms - New Glory Brewing
+style: Hazy Pale Ale
 size: 16 oz
-abv: 5
-price: 7
+abv: 5.8
+price: 8
 available: true
 order: 4
 ---
 
-Fruity crowd favorite! Nom nom!
+Hazy Pale from putting the mac down from Sactown! Nom nom!
