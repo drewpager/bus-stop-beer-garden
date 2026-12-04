@@ -1,11 +1,11 @@
 ---
-name: Motorboatin' -  Morgan Territory Brewing
-style: West Coast IPA
+name: West Coast Slang -  Fieldwork Brewing Co.
+style: Double Dry Hop West Coast IPA
 size: 16 oz
-abv: 7.2
+abv: 7
 price: 8
 available: true
 order: 6
 ---
 
-A true American IPA straight outta Sactown nom nom
+Double dry hopped West Coast IPA ! nom nom
