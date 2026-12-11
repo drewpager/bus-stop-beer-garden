@@ -1,8 +1,8 @@
 ---
-name: Moon Time - Morgan Territory Brewing
+name: PULP - Fieldwork Brewing Co.
 style: Hazy IPA
 size: 16 oz
-abv: 6.8
+abv: 6.9
 price: 8
 available: true
 order: 5
