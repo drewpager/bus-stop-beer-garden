@@ -1,11 +1,11 @@
 ---
-name: Red Tide - Black Orchid Brewing
+name: Chronic Ale - Pizza Port
 style: American Amber Ale
 size: 16 oz
-abv: 6.5
-price: 8
+abv: 4.9
+price: 7
 available: true
 order: 1
 ---
 
-Ride the tide from right here in Modesto! Nom nom!
+A San Diego area classic! Nom nom!
