@@ -1,9 +1,9 @@
 ---
-name: Glorious Mango Lime - Morgan Territory Brewing
+name: Desert Bender - Bike Dog Brewing co.
 style: Kettle Sour
 size: 16 0z
-abv: 6
-price: 8
+abv: 7.2
+price: 9
 available: true
 order: 10
 ---
