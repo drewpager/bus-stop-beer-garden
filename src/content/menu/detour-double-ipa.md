@@ -1,11 +1,11 @@
 ---
-name: Desert Bender - Bike Dog Brewing co.
-style: Kettle Sour
+name: Campfire Stout - Highwater Brewing
+style: American Stout
 size: 16 0z
-abv: 7.2
-price: 9
+abv: 6.5
+price: 8
 available: true
 order: 10
 ---
 
-A kettle sour that hits tha spot! nom nom
+Warm yourself up with glass of this stout! nom nom
