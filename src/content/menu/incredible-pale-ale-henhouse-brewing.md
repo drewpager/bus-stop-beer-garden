@@ -4,7 +4,7 @@ style: West Coast/American IPA
 size: 16oz
 abv: 6.9
 price: 8
-available: true
+available: false
 order: 2
 ---
 
