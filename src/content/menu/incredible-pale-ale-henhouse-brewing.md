@@ -1,11 +1,11 @@
 ---
-name: Henhouse IPA - Henhouse Brewing
-style: West Coast/American IPA
+name: Beach Snack - Altamont Beer Works
+style: Japanese Rice Lager
 size: 16oz
-abv: 6.9
-price: 8
+abv: 4.1
+price: 7
 available: false
 order: 2
 ---
 
-The hens left Petaluma and hopped on the bus. Nom nom!
+Tasty snack indeed! Nom nom!
