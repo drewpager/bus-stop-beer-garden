@@ -1,9 +1,9 @@
 ---
-name: Cerevza Murrieta - Altamont Beer Works
-style: Mexican Lager
+name: Fall IPA
+style: West Coast IPA
 size: 16 oz
-abv: 4.7
-price: 7
+abv: 7
+price: 8
 available: true
 order: 9
 ---
