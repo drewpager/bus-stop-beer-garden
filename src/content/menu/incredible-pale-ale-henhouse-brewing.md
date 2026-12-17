@@ -4,7 +4,7 @@ style: Japanese Rice Lager
 size: 16oz
 abv: 4.1
 price: 7
-available: false
+available: true
 order: 2
 ---
 
