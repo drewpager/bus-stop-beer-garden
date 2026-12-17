@@ -1,5 +1,5 @@
 ---
-name: Fall IPA
+name: Fall IPA - Faction Brewing
 style: West Coast IPA
 size: 16 oz
 abv: 7
