@@ -1,11 +1,11 @@
 ---
-name: Beach Snack - Altamont Beer Works
-style: Japanese Rice Lager
+name: Peaches - Crow & Wolf Brewing Co.
+style: Sour
 size: 16oz
-abv: 4.1
-price: 7
+abv: 6
+price: 9
 available: true
 order: 2
 ---
 
-Tasty snack indeed! Nom nom!
+This peach sour will make you keen! Nom nom!
