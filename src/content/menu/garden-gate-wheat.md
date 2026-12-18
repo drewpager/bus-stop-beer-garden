@@ -1,8 +1,8 @@
 ---
-name: West Coast Slang -  Fieldwork Brewing Co.
-style: Double Dry Hop West Coast IPA
+name: Coastin' - Pizza Port Brewing co.
+style: Tropical IPA
 size: 16 oz
-abv: 7
+abv: 8.2
 price: 8
 available: true
 order: 6
